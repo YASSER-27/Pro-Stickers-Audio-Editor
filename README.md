@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/platform-Windows-0078D6.svg?style=for-the-badge" alt="Platform" />
   </a>
   <a href="https://github.com/YASSER-27/Pro-Stickers-Audio-Editor/releases/download/1.0.2/Stick.Setup.1.0.0.exe">
-    <img src="https://img.shields.io/badge/Bowow%20-%201.5.1-blue?style=for-the-badge&logo=github" alt="Download" />
+    <img src="https://img.shields.io/badge/stickereditor%20-%201.0.2-blue?style=for-the-badge&logo=github" alt="Download" />
   </a>
 </p>
 
