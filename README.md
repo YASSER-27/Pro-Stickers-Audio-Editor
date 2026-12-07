@@ -2,14 +2,14 @@
   <img src="assets/icon.png" alt="App Icon" width="120" />
 </p>
 
-<h1 align="center">Pro-Stickers-Audio-Editor</h1>
+<h1 align="center">Pro-Stickers-Audio-Editor 1.3.3</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <a href="https://github.com/yasser-27">
     <img src="https://img.shields.io/badge/platform-Windows-0078D6.svg?style=for-the-badge" alt="Platform" />
   </a>
-  <a href="https://github.com/YASSER-27/Pro-Stickers-Audio-Editor/releases/download/1.0.2/Stick.Setup.1.0.0.exe">
+  <a href="https://github.com/YASSER-27/Pro-Stickers-Audio-Editor/releases/download/1.3.3/Stick-Setup-1.3.3.exe">
     <img src="https://img.shields.io/badge/stickereditor%20-%201.3.3-blue?style=for-the-badge&logo=github" alt="Download" />
   </a>
 </p>
@@ -54,3 +54,24 @@
 </p>
 
 
+### Install Dependencies
+```bash
+npm install
+```
+
+### Run Development Server
+```bash
+npm run dev
+```
+
+### Build for Production
+```bash
+npm run build
+npm run dist
+```
+
+# Author
+
+**Yasser**
+
+- GitHub: [YASSER-27](https://github.com/YASSER-27)
