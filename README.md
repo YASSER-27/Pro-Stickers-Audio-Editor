@@ -10,22 +10,47 @@
     <img src="https://img.shields.io/badge/platform-Windows-0078D6.svg?style=for-the-badge" alt="Platform" />
   </a>
   <a href="https://github.com/YASSER-27/Pro-Stickers-Audio-Editor/releases/download/1.0.2/Stick.Setup.1.0.0.exe">
-    <img src="https://img.shields.io/badge/stickereditor%20-%201.0.2-blue?style=for-the-badge&logo=github" alt="Download" />
+    <img src="https://img.shields.io/badge/stickereditor%20-%201.3.3-blue?style=for-the-badge&logo=github" alt="Download" />
   </a>
 </p>
 
 <p align="center">
-  تطبيق سطح المكتب لصنع ستيكرات بالصوت | Stickers Audio Editor Desktop App (Windows 7/8/10/11)
+ صنع ستيكرات بالصوت | Stickers Audio Editor
 </p>
 
 ---
 
 ### Features
-- Download Video From Social
-- Fast Rendering
-- Auto Generate More Than 200 Stickers + Audio From One Video
-- Add Audio To Sticker [WEPQ]
+- Download videos from social media platforms
+- Fast rendering
+- Auto-generate 200+ stickers and audio clips from a single video
+- Add audio to stickers (`WEPQ`)
+- Pack audio and stickers together
+- Fixed `512x512` preview canvas
+- Touch screen support
+- Major UI and logic improvements
+- Export `WEPQ` + `OGG`, plus `MP4` export (direct copy button from video)
+- New fast range cutting for video URLs (audio and video), exporting in `480p` for fast downloads
+- Movable/draggable range for better visibility and smooth, precise control
+- Updated automatic random clip generation logic based on total video duration
+- Added folder video import for batch-adding videos
+- Added folder-open buttons to the right panel for saved and generated videos (matching the download folder button in the left panel)
+- Fixed the app update button (now working; non-functional in the first release)
+- Added a "Clear Temporary App Data" button
+- Added a Fullscreen button for better visibility and a more comfortable workflow
+
+### Additional Info
+
+**Bottom Panel:**
+- **Single click:** Play item
+- **Double click:** Add item to editor
+  
+**Profile Image & Banner:**
+- **Single click on image or banner:** Opens two display options (`Animated` and `Static`) allowing you to pause or toggle animations.
+
 
 <p align="center">
   <img width="1916" height="987" alt="App Preview" src="https://github.com/user-attachments/assets/f9b141a8-69c7-4fdb-9269-af98755844fa" />
 </p>
+
+
