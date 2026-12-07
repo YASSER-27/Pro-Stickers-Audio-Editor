@@ -50,7 +50,7 @@
 
 
 <p align="center">
-  <img width="1916" height="987" alt="App Preview" src="https://github.com/user-attachments/assets/f9b141a8-69c7-4fdb-9269-af98755844fa" />
+  <img width="1916" height="987" alt="App Preview" src="assets/le3rbi_intro_bg.webp" />
 </p>
 
 
