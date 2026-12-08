@@ -10,12 +10,19 @@
     <img src="https://img.shields.io/badge/platform-Windows-0078D6.svg?style=for-the-badge" alt="Platform" />
   </a>
   <a href="https://github.com/YASSER-27/Pro-Stickers-Audio-Editor/releases/download/1.3.3/Stick-Setup-1.3.3.exe">
-    <img src="https://img.shields.io/badge/stickereditor%20-%201.3.3-blue?style=for-the-badge&logo=github" alt="Download" />
+    <img src="https://img.shields.io/badge/stickereditor%20-%2064bt1.3.3-blue?style=for-the-badge&logo=github" alt="Download" />
+  </a>
+   </a>
+  <a href="https://github.com/YASSER-27/Pro-Stickers-Audio-Editor/releases/download/1.3.3/Stick32-Setup-1.3.3-ia32.exe">
+    <img src="https://img.shields.io/badge/stickereditor%20-%2032bt1.3.3-blue?style=for-the-badge&logo=github" alt="Download" />
   </a>
 </p>
 
 <p align="center">
  صنع ستيكرات بالصوت | Stickers Audio Editor
+</p>
+<p align="center">
+  <img src="assets/showcase_20261208_152421.png" width="800" alt="App Preview" />
 </p>
 
 ---
